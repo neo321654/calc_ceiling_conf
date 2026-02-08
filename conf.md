@@ -6,7 +6,7 @@
 
 CalcCeling ("we", "our", "the app") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.
 
-## Information We Collect
+## Information We  Collect
 
 ### Information We DO NOT Collect:
 - Personal information (name, email, phone number)
